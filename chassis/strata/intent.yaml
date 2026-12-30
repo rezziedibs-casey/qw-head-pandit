@@ -29,14 +29,14 @@ nodes:
       astrology questions for any person or project, so it is a standing
       capability of the agent. Consequences: the workspace home is the
       app-managed root skills/head-pandit/, not projects/qualliewood/skills/, and
-      it is out of the Qualliewood Drive manifest and its 68-row upload set. The
-      repo KEEPS the name qw-head-pandit. An earlier version of this node said
-      the prefix moves to skill-; never acted on, now rejected. No phone route
+      it is out of the Qualliewood Drive manifest and its upload set. The repo
+      KEEPS the name qw-head-pandit; an earlier version of this node said the
+      prefix moves to skill-, never acted on, now rejected. No phone route
       renames a repo, and a second repo under a new name would be a duplicate
-      that breaks the address the installed skill remembers. The prefix is
+      breaking the address the installed skill remembers. The prefix is
       historical, not a scope claim; hub-registry reserves skill- for general
       skills made from here on. The 2026-11-02 filing under Qualliewood is
-      superseded. comfyui/ and openrouter-image-video/ stay put - those two
+      superseded. comfyui/ and openrouter-image-video/ stay put, those two
       genuinely serve the Qualliewood pipeline.
     valid_from: 2026-12-30
     valid_to: null
@@ -66,10 +66,22 @@ nodes:
     status: active
     confidence: stated
     why: >
-      The verification protocol in 00-INDEX. Unverifiable equals unusable. This
-      is what separates the skill from a plausible-sounding horoscope app.
+      The verification protocol in 00-INDEX. Unverifiable equals unusable, and a
+      contested value carries [UNCERTAIN] with the sources named rather than a
+      single confident figure. This is what separates the skill from a plausible
+      horoscope app.
     valid_from: 2026-09-23
     valid_to: null
     observed_at: 2026-12-30
     source: reference/00-INDEX.md Verification Protocol
-    stamped_by
+    stamped_by: phone:casey
+
+edges:
+  - from: intent:classification-general-skill
+    to: intent:goal-reference-skill
+    kind: serves
+    why: A standing capability is the only home for a reference read across devices
+  - from: intent:constraint-verified-only
+    to: intent:goal-reference-skill
+    kind: constrains
+    why: Arithmetic in versioned files is only better than recall if it is checked
