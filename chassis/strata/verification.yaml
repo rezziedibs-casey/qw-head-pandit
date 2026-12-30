@@ -64,3 +64,55 @@ nodes:
     valid_from: 2026-12-30
     source: J2000 equatorial coordinates, obliquity 23.4392911°
     stamped_by: phone:casey
+
+  - id: verification:moon-moolatrikona
+    kind: finding
+    name: Moon moolatrikona band left contested
+    status: flagged-not-fixed
+    confidence: uncertain
+    why: >
+      Three ranges circulate: 3-30, 4-30 and 3-20 in Taurus. Sources split, so
+      picking one would invent authority. Flagged [UNCERTAIN] with all three named.
+      Do not "correct" this to a single value.
+    valid_from: 2026-12-30
+    source: recension split across BPHS editions and software defaults
+    stamped_by: phone:casey
+
+  - id: verification:natal-243-vs-prashna-249
+    kind: finding
+    name: Natal sub table is 243; 249 is the prashna horary scale
+    status: corrected
+    confidence: verified
+    why: >
+      The files called the difference a naming convention. It is not. 243 = 9 subs x
+      27 nakshatras. 249 is a separate horary-number scale mapping a chosen number to
+      a position. Neither derives from the other. Flagged in 05 §2.2 and 06 §1.
+    valid_from: 2026-12-30
+    source: JHora KP sub-lord tables; KP Readers prashna numbering
+    stamped_by: phone:casey
+
+  - id: verification:rejected-claim-sign-boundary-split
+    kind: finding
+    name: Reviewer claim rejected - extra six divisions at sign boundaries
+    status: rejected
+    confidence: verified
+    why: >
+      An earlier review asserted the 249 scale splits six extra divisions at sign
+      boundaries. That was wrong and was never in the files. Recorded so the claim is
+      not repeated as fact.
+    valid_from: 2026-12-30
+    source: recomputation of the 9x27 natal table
+    stamped_by: phone:casey
+
+  - id: verification:rejected-claim-moon-mean-anomaly
+    kind: finding
+    name: Reviewer claim rejected - Moon constant mislabelled as mean anomaly
+    status: rejected
+    confidence: verified
+    why: >
+      An earlier review said a Moon constant was labelled mean anomaly but is mean
+      longitude. 05 §3.5 already labels it L-prime, mean longitude, correctly. The
+      error was the reviewer's, not the file's.
+    valid_from: 2026-12-30
+    source: reference/05 §3.5 as written
+    stamped_by: phone:casey
