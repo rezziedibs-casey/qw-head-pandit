@@ -1,0 +1,66 @@
+# stratum: verification — what was checked, against what, what it found.
+# The 2026-12-30 re-check of every formula in reference/.
+
+nodes:
+  - id: verification:kp-sub-lord-sequence
+    kind: finding
+    name: KP sub sequence rotates to the star lord
+    status: corrected
+    confidence: verified
+    why: >
+      Widths are fixed, order is not. 06 ran the cycle from Ketu in every star, so
+      Taurus 16°26′ in Rohini came out Rahu. Correct: sub Saturn, sub-sub Venus;
+      JHora puts Rohini's Saturn sub at 15°40′–17°46′40″. The file held three answers
+      for one point — rule implied Saturn, example computed Rahu, KAT 8 asserted Sun.
+      Now unified.
+    valid_from: 2026-12-30
+    source: JHora KP sub-lord tables; KP Readers
+    stamped_by: phone:casey
+
+  - id: verification:rohini-span
+    kind: finding
+    name: Rohini spans 10°00′–23°20′ Taurus
+    status: corrected
+    confidence: verified
+    why: The worked example mislabelled the star's own boundaries.
+    valid_from: 2026-12-30
+    source: 27 × 13°20′ from Ashwini
+    stamped_by: phone:casey
+
+  - id: verification:arudha-count-rule
+    kind: finding
+    name: Arudha counts n signs from the LORD, not the house sign
+    status: corrected
+    confidence: verified
+    why: >
+      03 §2.1 said count from S; that returns L itself, a no-op. The file's own AL
+      example (Aries lagna, Mars in Leo, n=4 → Sagittarius) counts from Leo. Root
+      repair — the Upapada slip was inherited from this line.
+    valid_from: 2026-12-30
+    source: internal consistency of 03 §2.1 with its worked example
+    stamped_by: phone:casey
+
+  - id: verification:upapada-example
+    kind: finding
+    name: Upapada example gives Scorpio, not Taurus
+    status: corrected
+    confidence: verified
+    why: >
+      12th = Pisces, lord Jupiter in Cancer: n = (4−12) mod 12 = 4; count 4 from the
+      lord → Scorpio, no exception fires. Old text claimed the 4th from Pisces.
+    valid_from: 2026-12-30
+    source: Jaimini Upadesa Sutras (Sareen); GrahaSutra
+    stamped_by: phone:casey
+
+  - id: verification:rigel-longitude
+    kind: finding
+    name: Rigel tropical J2000 λ = 76.85°, not 78.10°
+    status: corrected
+    confidence: verified
+    why: >
+      All twelve longitudes recomputed from catalog RA/Dec. Eleven matched the printed
+      value to 0.01°; Rigel was the lone outlier, so the entry was wrong, not the
+      method.
+    valid_from: 2026-12-30
+    source: J2000 equatorial coordinates, obliquity 23.4392911°
+    stamped_by: phone:casey
