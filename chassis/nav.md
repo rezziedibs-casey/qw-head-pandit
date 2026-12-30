@@ -11,17 +11,20 @@ manifest. Ruled by Sire 2026-12-30; see `strata/intent.yaml`.
 
 **State of things**
 Shipped and installed. Every formula re-verified 2026-12-30; five corrections
-landed, one contested value left flagged rather than resolved. Repo rename
-`qw-head-pandit` → `skill-head-pandit` is **pending** — no rename route was
-available on the phone that hour. Until it lands, `qw-head-pandit` is the
-working address and `skill-` is the intended one.
+landed, one contested value left flagged rather than resolved.
+
+The repo is named `qw-head-pandit` and **stays** named that. An earlier note
+here claimed a rename to `skill-head-pandit` was pending. It was never
+available and it is not wanted: no phone route renames a repo, and standing up
+a second repo under a new name would be a duplicate that breaks the address the
+installed skill remembers. The `qw-` prefix is historical, not a scope claim.
+`skill-` is now a reserved prefix for general skills created from here on.
 
 **What matters right now**
 - The KP sub-lord sequence rotates to the **star lord**, never anchored at Ketu.
   That single bug produced three conflicting answers in one file.
 - `strata/verification.yaml` is the record of what was checked and how.
-- The installed skill remembers this repo's address. A rename changes the
-  address, so re-import after it lands rather than trusting the old link.
+- The installed skill points at this address. Do not move the repo.
 
 **Where the bodies are**
 - Moon moolatrikona band: three ranges circulate, none authoritative. Left
