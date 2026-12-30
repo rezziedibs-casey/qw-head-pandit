@@ -12,3 +12,7 @@
 2026-12-30T21:59Z | phone:casey | verification:249-divisions | reject-own-finding | my claim that the extra six split at sign boundaries was wrong. Natal table is 243 (9×27); 249 is the prashna horary-number scale, a different system
 2026-12-30T22:00Z | phone:casey | verification:moon-mean-anomaly | reject-own-finding | the constant is not in the skill; 05 §3.5 labels L′ mean longitude correctly. The error was mine, not the file's
 2026-12-30T22:02Z | phone:casey | structure:file-ref-05 | !overwrite-retry | two pushes truncated inside my own tool-call budget; completed via a subagent with a fresh budget, verified 11814 B
+2026-12-30T22:45Z | phone:casey | intent:classification-general-skill | create | Sire ruled head-pandit a general skill, not Qualliewood work; filing, manifest scope and registry Domain all follow the ruling
+2026-12-30T22:52Z | phone:casey | intent:classification-general-skill | correct | the node had claimed a pending rename to skill-head-pandit. Never available from the phone, never wanted. Rejected; the repo keeps qw-head-pandit and the prefix is historical
+2026-12-30T23:09Z | phone:casey | strata/intent.yaml | !rewrite | the pushed copy ended on a bare `stamped_by` token inside constraint-verified-only and did not parse. Rebuilt whole, 3456 B, read back at commit 6af50ad
+2026-12-30T23:10Z | phone:casey | strata/verification.yaml | verify | read back intact, 9 nodes, no truncation — the earlier failure was confined to intent.yaml
