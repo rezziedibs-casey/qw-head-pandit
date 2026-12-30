@@ -9,14 +9,35 @@ nodes:
     status: active
     confidence: stated
     why: >
-      Sire runs Qualliewood and reads charts through agents on phone, desktop and
-      voice. A reading is only as good as the arithmetic under it, so the formulas
-      live in versioned files rather than in a model's recall. The Head Pandit
-      serves the king's interest, and the king's interest is truth.
+      Sire reads charts through agents on phone, desktop and voice. A reading is
+      only as good as the arithmetic under it, so the formulas live in versioned
+      files rather than in a model's recall. The Head Pandit serves the king's
+      interest, and the king's interest is truth.
     valid_from: 2026-09-23
     valid_to: null
     observed_at: 2026-12-30
     source: SKILL.md front matter and Data Integrity section
+    stamped_by: phone:casey
+
+  - id: intent:classification-general-skill
+    kind: decision
+    stratum: intent
+    name: A general capability, not a project asset
+    status: active
+    confidence: stated
+    why: >
+      Sire ruled 2026-12-30 that head-pandit is not Qualliewood work. It answers
+      astrology questions for any person or project, so it is a standing
+      capability of the agent. Consequences: the workspace home is the
+      app-managed root skills/head-pandit/, not projects/qualliewood/skills/; it
+      is out of the Qualliewood Drive manifest; the repo prefix moves from qw-
+      to skill-. The 2026-11-02 filing that put it under Qualliewood is
+      superseded, and comfyui/ and openrouter-image-video/ stay where they are,
+      because those two genuinely serve the Qualliewood pipeline.
+    valid_from: 2026-12-30
+    valid_to: null
+    observed_at: 2026-12-30
+    source: Sire, phone chat 2026-12-30
     stamped_by: phone:casey
 
   - id: intent:constraint-chart-agnostic
