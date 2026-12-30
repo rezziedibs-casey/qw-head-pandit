@@ -1,0 +1,52 @@
+# Chassis manifest — the machine-readable signpost. Third file an agent reads.
+spec_version: 2.0.0
+project: qw-head-pandit
+pack_seed: none
+created: 2026-12-30
+
+strata:
+  - id: intent
+    file: strata/intent.yaml
+    concern: why this exists
+    cadence: quarterly
+    last_reconciled: 2026-12-30
+    authority:
+      phone: decide
+      desktop: decide
+      scout: propose
+      iris: propose
+      subagent: propose
+
+  - id: structure
+    file: strata/structure.yaml
+    concern: the files and who owns them
+    cadence: monthly
+    last_reconciled: 2026-12-30
+    authority:
+      phone: mutate
+      desktop: mutate
+      scout: propose
+      iris: propose
+      subagent: propose
+
+  - id: verification
+    file: strata/verification.yaml
+    concern: which formula was checked, against what, and what it found
+    cadence: on-change
+    last_reconciled: 2026-12-30
+    authority:
+      phone: mutate
+      desktop: mutate
+      scout: propose
+      iris: propose
+      subagent: propose
+
+unmapped: []
+
+scorecards:
+  law: []
+  advisory:
+    - a contested value must carry [UNCERTAIN] with the sources named
+    - no birth data in this repo, ever (the skill is chart-agnostic by rule)
+
+authority_levels: [read, propose, mutate, decide]

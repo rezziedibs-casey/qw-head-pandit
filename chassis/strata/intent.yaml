@@ -1,0 +1,51 @@
+# stratum: intent
+# Concern: why this exists. Cadence: quarterly. Highest authority required.
+
+nodes:
+  - id: intent:goal-reference-skill
+    kind: goal
+    stratum: intent
+    name: A complete, honest Vedic astrology reference an agent can compute from
+    status: active
+    confidence: stated
+    why: >
+      Sire runs Qualliewood and reads charts through agents on phone, desktop and
+      voice. A reading is only as good as the arithmetic under it, so the formulas
+      live in versioned files rather than in a model's recall. The Head Pandit
+      serves the king's interest, and the king's interest is truth.
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: SKILL.md front matter and Data Integrity section
+    stamped_by: phone:casey
+
+  - id: intent:constraint-chart-agnostic
+    kind: constraint
+    stratum: intent
+    name: No person's birth data in this repo
+    status: active
+    confidence: stated
+    why: >
+      Stated as rule 10 of the skill and in its Privacy section. Birth data is
+      private; the repo is public on the machine account. A hard line, not a
+      preference.
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: SKILL.md rules 10 and Privacy & Secrecy
+    stamped_by: phone:casey
+
+  - id: intent:constraint-verified-only
+    kind: constraint
+    stratum: intent
+    name: Two sources before a formula ships, otherwise flag it
+    status: active
+    confidence: stated
+    why: >
+      The verification protocol in 00-INDEX. Unverifiable equals unusable. This is
+      what separates the skill from a plausible-sounding horoscope app.
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: reference/00-INDEX.md Verification Protocol
+    stamped_by: phone:casey

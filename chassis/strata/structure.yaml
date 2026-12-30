@@ -1,0 +1,132 @@
+# stratum: structure
+# Concern: what the parts are and who owns them. Cadence: monthly.
+
+nodes:
+  - id: structure:file-skill-md
+    kind: artifact
+    stratum: structure
+    name: SKILL.md
+    status: shipped
+    confidence: verified
+    why: Entry point. Front matter is what the installer reads to decide when the
+      skill fires; the body is the calculation protocol and the ten court functions.
+    size_bytes: 11861
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@bda0192
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-00
+    kind: artifact
+    stratum: structure
+    name: reference/00-INDEX.md
+    status: shipped
+    confidence: verified
+    why: Conventions, the [UNCERTAIN]/[FLAG] legend, the ten known-answer tests,
+      and the eighteen canonical sources. Every other file defers to this one.
+    size_bytes: 7459
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@3c7ed12
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-01
+    kind: artifact
+    stratum: structure
+    name: reference/01-grahas-dignities-vargas.md
+    status: shipped
+    confidence: verified
+    why: Graha arithmetic, dignity and friendship tables, the 16 vargas with
+      worked examples.
+    size_bytes: 6817
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@5fe66a7
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-02
+    kind: artifact
+    stratum: structure
+    name: reference/02-bhavas-lagnas-upagrahas.md
+    status: shipped
+    confidence: verified
+    why: House systems, the seven special lagnas, all eleven upagrahas with both
+      recensions declared.
+    size_bytes: 6512
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@525a9fd
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-03
+    kind: artifact
+    stratum: structure
+    name: reference/03-jaimini-dashas.md
+    status: shipped
+    confidence: verified
+    why: Karakas, arudhas, Upapada, and every dasha system with its balance rule.
+    size_bytes: 7782
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@9048333
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-04
+    kind: artifact
+    stratum: structure
+    name: reference/04-panchanga-shadbala-ashtakavarga-yogas.md
+    status: shipped
+    confidence: verified
+    why: Panchanga limbs, shadbala and vimshopaka, ashtakavarga with both
+      reductions, yoga formations.
+    size_bytes: 8379
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@b8dd6bd
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-05
+    kind: artifact
+    stratum: structure
+    name: reference/05-tajika-sahams-kp-astronomy-stars.md
+    status: shipped
+    confidence: verified
+    why: Tajika and the 35 sahams, KP sub-lord rules, astronomy constants, the
+      fixed-star table. Largest file; the one that truncated twice on transfer.
+    size_bytes: 11814
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@b9a92af
+    stamped_by: phone:casey
+
+  - id: structure:file-ref-06
+    kind: artifact
+    stratum: structure
+    name: reference/06-kp-sudarshana-sarvatobhadra.md
+    status: shipped
+    confidence: verified
+    why: KP sub-lord algorithm with the worked example, Sudarshana and
+      Sarvatobhadra chakras.
+    size_bytes: 10590
+    valid_from: 2026-09-23
+    valid_to: null
+    observed_at: 2026-12-30
+    source: rezziedibs-casey/qw-head-pandit@09414d9
+    stamped_by: phone:casey
+
+edges:
+  - from: structure:file-skill-md
+    to: structure:file-ref-00
+    kind: depends_on
+    why: SKILL.md points every formula at the reference library
+  - from: structure:file-ref-06
+    to: structure:file-ref-05
+    kind: depends_on
+    why: 05 §2 states the KP rule, 06 §1.5 carries the worked example
